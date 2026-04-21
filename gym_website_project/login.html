@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Member Login - Fit Life Gym</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: url('images/pattern-bg.jpg') repeat;
+        background-size: 350px;
+        overflow-x: hidden;
+    }
+
+    .overlay {
+        background: rgba(0, 0, 0, 0.65);
+        min-height: 100vh;
+        padding-bottom: 40px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.9);
+        padding: 18px 40px;
+        color: white;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    }
+
+    .logo {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        color: #00eaff;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 17px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffdd00;
+    }
+
+    /* LOGIN SECTION */
+    .login-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    /* LOGIN BOX */
+    .login-box {
+        width: 420px;
+        background: rgba(255, 255, 255, 0.12);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 35px;
+        color: white;
+        box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        text-align: center;
+        animation: fadeIn 0.7s ease-out;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .login-box h2 {
+        font-size: 28px;
+        margin-bottom: 18px;
+        color: #00eaff;
+        text-shadow: 0 0 12px rgba(0, 255, 255, 0.7);
+    }
+
+    /* INPUTS */
+    .input-group {
+        text-align: left;
+        margin-top: 15px;
+    }
+
+    label {
+        color: #cfefff;
+        font-size: 15px;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: none;
+        margin-top: 5px;
+        outline: none;
+        font-size: 15px;
+        background: rgba(255, 255, 255, 0.85);
+    }
+
+    /* BUTTONS */
+    .btn {
+        width: 100%;
+        padding: 14px;
+        border: none;
+        border-radius: 10px;
+        margin-top: 25px;
+        font-size: 18px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+    .primary {
+        background: linear-gradient(90deg, #00eaff, #007bff);
+        color: black;
+    }
+
+    .primary:hover {
+        background: linear-gradient(90deg, #00bcd4, #0059ff);
+        color: white;
+        box-shadow: 0 0 15px rgba(0, 255, 255, 0.7);
+    }
+
+    .note {
+        margin-top: 15px;
+        font-size: 13px;
+        color: #cfefff;
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 15px;
+        color: white;
+        background: rgba(0, 0, 0, 0.7);
+        font-size: 15px;
+        letter-spacing: 0.5px;
+        margin-top: 20px;
+    }
+</style>
+
+</head>
+
+<body>
+<div class="overlay">
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <h1 class="logo">FIT LIFE GYM</h1>
+        <nav>
+            <a href="index.html">Home</a>
+  
+            <a href="admin_login.html">Admin</a>
+        </nav>
+    </header>
+
+    <!-- Login Section -->
+    <section class="login-section">
+        <div class="login-box">
+
+            <h2>Member Login</h2>
+
+            <form action="php/login_user.php" method="POST">
+
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" name="username" required placeholder="Enter your username">
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" name="password" required placeholder="Enter your password">
+                </div>
+
+                <button type="submit" class="btn primary">Login</button>
+
+            </form>
+
+            <p class="note">Don’t have an account? Contact gym admin.</p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Fit Life Gym | All Rights Reserved
+    </footer>
+
+</div>
+</body>
+</html>

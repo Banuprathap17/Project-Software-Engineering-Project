@@ -1,0 +1,417 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+    background: #f3f3f3;
+    color: #333;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 50px;
+    background: #111;
+    color: #fff;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #ffae00;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 50px;
+    background: #fff;
+}
+
+.hero-text {
+    max-width: 50%;
+    padding-top: 30px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.btn-box {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 17px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn.primary {
+    background: #ffae00;
+    color: #111;
+    Font-weight: bold;
+}
+
+.btn.primary:hover {
+    background: #ff9900;
+}
+
+.btn.secondary {
+    background: #111;
+    color: #fff;
+}
+
+.btn.secondary:hover {
+    background: #333;
+}
+
+/* Hero Image */
+.hero-image img {
+    width: 480px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Feature Section */
+.features {
+    padding: 50px 40px;
+    background: #fafafa;
+}
+
+.center {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: flex;
+    justify-content: space-between;
+}
+
+.feature-card {
+    width: 30%;
+    background: #fff;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.feature-card h3 {
+    margin: 12px 0;
+    font-size: 22px;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: #666;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    margin-top: 50px;
+    font-size: 14px;
+}
+/* Login Page Design */
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.login-box {
+    width: 380px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-box h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.full-btn {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.note {
+    margin-top: 15px;
+    color: #666;
+    font-size: 14px;
+}
+/* Sections Page */
+.section-header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.section-header h2 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.sections-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 40px;
+}
+
+.section-card {
+    width: 280px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding-bottom: 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.section-card:hover {
+    transform: translateY(-6px);
+}
+
+.section-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.section-card h3 {
+    font-size: 22px;
+    margin: 12px 0;
+}
+
+.section-card p {
+    font-size: 15px;
+    padding: 0 12px;
+    color: #666;
+    margin-bottom: 15px;
+}
+/* Section Detail Page */
+.detail-container {
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.detail-box {
+    width: 500px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.detail-image {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+.detail-desc {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.slot-form {
+    text-align: left;
+}
+
+.slot-form label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.slot-form select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+/* Login Page Design */
+.login-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+
+.login-box {
+    width: 380px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.login-box h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.full-btn {
+    width: 100%;
+    margin-top: 15px;
+}
+
+.note {
+    margin-top: 15px;
+    color: #666;
+    font-size: 14px;
+}
+/* Admin Dashboard */
+.admin-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px 40px;
+}
+
+.admin-card {
+    width: 320px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    text-align: left;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-5px);
+}
+
+.admin-card h3 {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #222;
+}
+
+.admin-card label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.admin-card input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+

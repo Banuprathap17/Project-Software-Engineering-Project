@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fit Life Gym - Sign Up</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Segoe UI, sans-serif;
+    background:url('images/gym1.jpg') no-repeat center center fixed;
+    background-size:cover;
+}
+
+.overlay{
+    min-height:100vh;
+    background:rgba(0,0,0,0.75);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.signup-box{
+    width:420px;
+    background:rgba(20,20,20,0.92);
+    border:1px solid rgba(0,234,255,0.18);
+    border-radius:22px;
+    padding:35px;
+    color:white;
+    box-shadow:0 0 30px rgba(0,234,255,0.15);
+}
+
+.signup-box h2{
+    margin:0 0 10px;
+    font-size:34px;
+    color:#00eaff;
+}
+
+.signup-box p{
+    color:#bdbdbd;
+    margin-bottom:25px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    margin-top:16px;
+    font-size:14px;
+    color:#d8d8d8;
+}
+
+input{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:#0d0d0d;
+    color:white;
+    font-size:15px;
+    box-sizing:border-box;
+}
+
+input:focus{
+    border:1px solid #00eaff;
+}
+
+.btn{
+    width:100%;
+    margin-top:24px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#00eaff;
+    color:black;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#00cfe0;
+}
+
+.bottom-text{
+    text-align:center;
+    margin-top:18px;
+    color:#bdbdbd;
+}
+
+.bottom-text a{
+    color:#00eaff;
+    text-decoration:none;
+}
+
+.back-home{
+    display:block;
+    text-align:center;
+    margin-top:14px;
+    color:#999;
+    text-decoration:none;
+}
+
+@media(max-width:500px){
+    .signup-box{
+        width:100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<div class="signup-box">
+
+<h2>Create Account</h2>
+<p>Join Fit Life Gym and start your fitness journey today.</p>
+
+<form action="php/register_user.php" method="POST">
+
+<label>Username</label>
+<input type="text" name="username" required>
+
+<label>Password</label>
+<input type="password" name="password" required>
+
+<button type="submit" class="btn">Create Account</button>
+
+</form>
+
+<div class="bottom-text">
+Already have an account?
+<a href="login.html">Login</a>
+</div>
+
+<a href="index.php" class="back-home">Back to Home</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

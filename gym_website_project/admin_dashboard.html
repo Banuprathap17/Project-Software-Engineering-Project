@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard - Fit Life Gym</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: url('images/pattern-bg.jpg') repeat;
+        background-size: 350px;
+    }
+
+    .overlay {
+        background: rgba(0, 0, 0, 0.65);
+        min-height: 100vh;
+        padding-bottom: 50px;
+    }
+
+    /* NAVBAR */
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: rgba(0, 0, 0, 0.9);
+        padding: 18px 40px;
+        color: white;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .logo {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: 1px;
+    }
+
+    nav a {
+        color: #00e5ff;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 17px;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #ffdd00;
+    }
+
+    /* HEADER */
+    .section-header {
+        text-align: center;
+        color: white;
+        padding: 40px 0 10px;
+    }
+
+    .section-header h2 {
+        font-size: 34px;
+        text-shadow: 0 0 10px rgba(0,255,255,0.7);
+    }
+
+    .section-header p {
+        font-size: 18px;
+        margin-top: 8px;
+        color: #cce7ff;
+    }
+
+    /* DASHBOARD GRID */
+    .admin-grid {
+        width: 90%;
+        margin: auto;
+        margin-top: 40px;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+    }
+
+    /* CARD */
+    .admin-card {
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(12px);
+        border-radius: 16px;
+        padding: 25px;
+        color: white;
+        box-shadow: 0 0 20px rgba(0,0,0,0.4);
+        border: 1px solid rgba(255,255,255,0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .admin-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 0 30px rgba(0,255,255,0.4);
+    }
+
+    .admin-card h3 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-size: 22px;
+        color: #00eaff;
+        text-shadow: 0 0 8px rgba(0,255,255,0.7);
+    }
+
+    /* FORM */
+    label {
+        display: block;
+        margin-top: 10px;
+        font-weight: 500;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: none;
+        margin-top: 5px;
+        outline: none;
+        font-size: 15px;
+    }
+
+    /* BUTTONS */
+    .btn {
+        display: block;
+        text-align: center;
+        padding: 12px;
+        font-size: 16px;
+        margin-top: 18px;
+        text-decoration: none;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+        font-weight: 600;
+    }
+
+    .primary {
+        background: linear-gradient(90deg, #00eaff, #007bff);
+        color: black;
+    }
+
+    .primary:hover {
+        background: linear-gradient(90deg, #00bcd4, #0059ff);
+        color: white;
+    }
+
+    .secondary {
+        background: linear-gradient(90deg, #ffcc00, #ff8800);
+        color: black;
+    }
+
+    .secondary:hover {
+        background: linear-gradient(90deg, #ffaa00, #ff5500);
+        color: white;
+    }
+
+    /* FOOTER */
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: white;
+        margin-top: 40px;
+        background: rgba(0,0,0,0.6);
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+</style>
+
+</head>
+
+<body>
+<div class="overlay">
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <h1 class="logo">FIT LIFE GYM</h1>
+        <nav>
+            <a href="admin_dashboard.html">Home</a>
+            <a href="admin_login.html">Logout</a>
+        </nav>
+    </header>
+
+    <!-- Dashboard Header -->
+    <section class="section-header">
+        <h2>Admin Dashboard</h2>
+        <p>Manage gym sections, time slots, users, and bookings.</p>
+    </section>
+
+    <!-- Admin Grid -->
+    <section class="admin-grid">
+
+        <!-- Add Section Card -->
+        <div class="admin-card">
+            <h3>Add New Section</h3>
+            <form action="php/admin_add_section.php" method="POST">
+                <label>Section Name</label>
+                <input type="text" name="section_name" required placeholder="e.g., Zumba, Yoga">
+
+                <label>Image/GIF URL</label>
+                <input type="text" name="image_url" required placeholder="images/yoga.gif">
+
+                <button type="submit" class="btn primary">Add Section</button>
+            </form>
+        </div>
+
+        <!-- Add Time Slot Card -->
+        <div class="admin-card">
+            <h3>Add Time Slot</h3>
+            <form action="php/admin_add_timeslot.php" method="POST">
+                <label>Section Name</label>
+                <input type="text" name="section_name" required placeholder="e.g., Zumba">
+
+                <label>Time Slot</label>
+                <input type="text" name="slot" required placeholder="Morning / Evening / Night">
+
+                <button class="btn primary">Add Slot</button>
+            </form>
+        </div>
+
+        <!-- View Users -->
+        <div class="admin-card">
+            <h3>View Registered Users</h3>
+            <a href="php/admin_view_users.php" class="btn secondary">Open</a>
+        </div>
+
+        <!-- View Bookings -->
+        <div class="admin-card">
+            <h3>View Bookings</h3>
+            <a href="php/admin_view_bookings.php" class="btn secondary">Open</a>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 Fit Life Gym | Admin Panel
+    </footer>
+
+</div>
+</body>
+</html>
